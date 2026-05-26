@@ -1,0 +1,177 @@
+/* ===== RESET ===== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BODY ===== */
+body{
+    display:flex;
+    background: #0f0f10;
+    color:#fff;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar{
+    width:250px;
+    height:100vh;
+    background: linear-gradient(180deg, #7a0c0c, #300202);
+    padding:20px;
+    position:fixed;
+}
+
+.sidebar h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#fff;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:15px 0;
+}
+
+.sidebar ul li a{
+    text-decoration:none;
+    color:#fff;
+    display:block;
+    padding:10px;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#b11212;
+}
+
+/* ===== CONTENIDO ===== */
+form, table, h3, p{
+    margin-left:270px;
+    padding:15px;
+}
+
+/* ===== FORM ===== */
+form{
+    background:#1c1c1e;
+    border-radius:12px;
+    margin-top:20px;
+    box-shadow:0 0 15px rgba(255,0,0,0.2);
+}
+
+/* INPUTS Y SELECT */
+select, input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:none;
+    border-radius:8px;
+    background:#2a2a2d;
+    color:#fff;
+    outline:none;
+}
+
+select:focus, input:focus{
+    border:1px solid #b11212;
+}
+
+/* FILAS PRODUCTOS */
+.fila{
+    display:flex;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+.fila select{
+    flex:2;
+}
+
+.fila input{
+    flex:1;
+}
+
+/* BOTONES */
+button{
+    background:linear-gradient(45deg, #b11212, #ff2b2b);
+    border:none;
+    padding:10px 15px;
+    color:#fff;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:linear-gradient(45deg, #ff2b2b, #b11212);
+}
+
+/* MENSAJE */
+p{
+    background:#b11212;
+    padding:10px;
+    border-radius:8px;
+    width:fit-content;
+}
+
+/* ===== TABLA ===== */
+table{
+    width:90%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:#1c1c1e;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#7a0c0c;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+    border-bottom:1px solid #333;
+}
+
+tr:hover{
+    background:#2a2a2d;
+}
+
+/* LINKS */
+a{
+    color:#ff4d4d;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+
+    .sidebar{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    form, table, h3, p{
+        margin-left:0;
+    }
+
+    .fila{
+        flex-direction:column;
+    }
+
+    table{
+        font-size:12px;
+    }
+}
